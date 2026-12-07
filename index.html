@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>teko software · Desarrollo web para negocios</title>
+<meta name="description" content="Estudio de software de Oberá, Misiones. Hacemos páginas web y menús digitales con pedidos por WhatsApp para negocios. 12 cuotas fijas y la web es tuya.">
+<meta name="theme-color" content="#0D2B22">
+<meta property="og:title" content="teko software · Software a tu modo.">
+<meta property="og:description" content="Páginas web y menús digitales con pedidos por WhatsApp. Oberá, Misiones.">
+<meta property="og:image" content="assets/img/miniburg-desktop.webp">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="styles.css?v=20261207170630">
+</head>
+<body>
+
+<!-- Íconos -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.98L2 22l5.17-1.5A9.93 9.93 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.07.89.9-3-.2-.31a8.2 8.2 0 1 1 6.85 3.75Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.66.31 2.77 2.77 0 0 0-.86 2.06 4.8 4.8 0 0 0 1 2.55 11 11 0 0 0 4.2 3.7c1.57.68 2.18.73 2.96.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.17-.47-.29Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 2.9h10A4.1 4.1 0 0 1 21.1 7v10a4.1 4.1 0 0 1-4.1 4.1H7A4.1 4.1 0 0 1 2.9 17V7A4.1 4.1 0 0 1 7 2.9Z"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 5.5h18v13H3z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="m3.5 6 8.5 7 8.5-7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6m0-6L10 14M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M5 12h14"/></symbol>
+  <symbol id="i-desk" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 4.5h18v12H3zM8 20h8m-4-3.5V20"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M7 2.5h10v19H7z"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M11 18.5h2"/></symbol>
+  <symbol id="i-scooter" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="2.5"/><circle cx="18" cy="17" r="2.5"/><path d="M8.5 17h7M15 17l-2-8h-3M13 9h3l2 8M4 11h5v3H4z"/></g></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v10h16V10M3 10l2-6h14l2 6zM3 10a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M10 20v-5h4v5"/></g></symbol>
+  <!-- comidas del demo -->
+  <symbol id="f-burger" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20c0-7 7-11 16-11s16 4 16 11z"/><path d="M7 26h34M9 26l3 4 3-4 3 4 3-4 3 4 3-4 3 4 3-4 3 4 3-4"/><path d="M8 33h32v1a5 5 0 0 1-5 5H13a5 5 0 0 1-5-5z"/></g><g fill="currentColor"><circle cx="19" cy="14" r="1"/><circle cx="25" cy="13" r="1"/><circle cx="30" cy="15" r="1"/></g></symbol>
+  <symbol id="f-bacon" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 19c0-7 7-10 16-10s16 3 16 10z"/><path d="M6 24c4-3 6 3 10 0s6 3 10 0 6 3 10 0 4 0 6 0"/><path d="M8 29h32"/><path d="M8 34h32v1a5 5 0 0 1-5 5H13a5 5 0 0 1-5-5z"/></g></symbol>
+  <symbol id="f-fries" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h24l-3 21H15z"/><path d="M16 20 14 7M21 20V5M26 20l1-14M31 20l3-11"/><path d="M13 27c4 3 18 3 22 0"/></g></symbol>
+  <symbol id="f-leaf" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20c0-7 7-11 16-11s16 4 16 11z"/><path d="M7 26c3-3 6 2 9-1s6 2 9-1 6 2 9-1 4 1 7 0"/><path d="M8 33h32v1a5 5 0 0 1-5 5H13a5 5 0 0 1-5-5z"/><path d="M33 6c-5 0-8 3-8 7 4 0 8-2 8-7zM25 13l4-4"/></g></symbol>
+  <symbol id="f-cheese" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 26h32l-3 14H11z"/><path d="M14 26l-2-12M20 26l-1-15M26 26l1-14M32 26l3-11"/><path d="M9 26c2 4 5-1 7 3s5-2 8 2 5-3 8 1 5-2 7-3"/></g></symbol>
+  <symbol id="f-soda" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 14h22l-3 28H16z"/><path d="M11 14h26M24 14l4-9 6-1"/><path d="M15 24h18"/></g></symbol>
+  <!-- servicios -->
+  <symbol id="s-menu" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="4" width="22" height="40" rx="4"/><path d="M18 14h12M18 20h8M18 26h12M18 32h6"/><circle cx="33" cy="35" r="7"/><path d="m30 35 2 2 4-4"/></g></symbol>
+  <symbol id="s-web" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="40" height="30" rx="4"/><path d="M4 15h40M19 23l-4 4 4 4m10-8 4 4-4 4m-3-10-4 12"/></g></symbol>
+  <symbol id="s-care" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M40 24a16 16 0 1 1-4.7-11.3"/><path d="M37 5v8h-8M24 16v8l5 4"/></g></symbol>
+
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4" stroke-linecap="round"/></g></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19.5 8.5a2.1 2.1 0 0 0-3-3L5 17z"/><path d="m14.5 7.5 3 3"/></g></symbol>
+</svg>
+
+<div class="loader" id="loader" role="status" aria-live="polite">
+  <div class="loader__in">
+    <img class="loader__logo" src="assets/img/logo.svg" alt="teko software" width="240" height="98" fetchpriority="high">
+    <div class="loader__bar"><i id="loaderBar"></i></div>
+    <p class="loader__txt mono"><span>cargando</span> <b id="loaderPct">0%</b></p>
+  </div>
+</div>
+
+<a class="skip" href="#inicio">Saltar al contenido</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a href="#inicio" class="nav__logo" aria-label="teko software, inicio"><img src="assets/img/logo.svg" alt="teko software" width="150" height="61"></a>
+    <nav class="nav__links" id="navLinks" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#planes">Planes</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="nav__right">
+      <a class="icon-btn" data-ig aria-label="Instagram de teko software"><svg><use href="#i-ig"/></svg></a>
+      <a class="btn btn--sm btn--mint" data-wa="Hola, quisiera solicitar un presupuesto para una página web."><svg><use href="#i-wa"/></svg><span>Solicitar presupuesto</span></a>
+      <button class="nav__burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+  <div class="nav__progress" id="progress"></div>
+</header>
+
+<main>
+<!-- ============ PORTADA ============ -->
+<section class="hero" id="inicio">
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="wrap hero__in">
+    <div class="hero__copy">
+      <p class="kicker intro" style="--i:0">Estudio de desarrollo web · Oberá, Misiones</p>
+      <h1 class="hero__title">
+        <span class="intro" style="--i:1">Páginas web y menús digitales para negocios que quieren <span class="mint">crecer.</span></span>
+      </h1>
+      <p class="hero__lead intro" style="--i:4">Diseñamos y desarrollamos el sitio de tu negocio con tu identidad, pedidos directos por WhatsApp y entrega en días. Pagás en 12 cuotas fijas y la web queda a tu nombre.</p>
+      <div class="hero__ctas intro" style="--i:5">
+        <a class="btn btn--mint btn--lg" data-wa="Hola, quisiera solicitar un presupuesto para una página web."><svg><use href="#i-wa"/></svg>Solicitar presupuesto</a>
+        <a class="btn btn--ghost btn--lg" href="#proyectos">Ver trabajos <svg><use href="#i-arrow"/></svg></a>
+      </div>
+      <ul class="hero__stats intro" style="--i:6">
+        <li><b class="mono"><span data-count="3">3</span>–<span data-count="15">15</span></b><span>días de<br>entrega</span></li>
+        <li><b class="mono"><span data-count="0">0</span>%</b><span>comisión<br>por pedido</span></li>
+        <li><b class="mono"><span data-count="100">100</span>%</b><span>diseño<br>a medida</span></li>
+      </ul>
+    </div>
+
+    <div class="hero__stage" id="stage" aria-label="Proyectos de teko en computadora y celular">
+      <div class="laptop intro-pop" style="--i:3">
+        <div class="laptop__screen"><div class="laptop__bar"><i></i><i></i><i></i><span>MiniBURG</span></div><div class="laptop__view"><img class="autopan" src="assets/img/full/miniburg-desktop-0.webp" alt="Página de MiniBURG en computadora"></div></div>
+        <div class="laptop__base"></div>
+      </div>
+      <div class="phone phone--hero intro-pop" style="--i:5">
+        <div class="phone__notch"></div>
+        <div class="phone__screen"><img class="autopan" style="animation-delay:3.4s" src="assets/img/coffeebreak-mobile-thumb.webp" alt="Página de Coffee Break en celular"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GARANTÍAS ============ -->
+<div class="trust">
+  <ul class="wrap trust__in">
+    <li class="reveal"><svg><use href="#i-pen"/></svg><div><b>Diseño propio</b><span>Con tu logo, tus colores y tus fotos.</span></div></li>
+    <li class="reveal"><svg><use href="#i-clock"/></svg><div><b>Plazos claros</b><span>Fechas de entrega desde el primer día.</span></div></li>
+    <li class="reveal"><svg><use href="#i-shield"/></svg><div><b>La web es tuya</b><span>Al terminar las cuotas, sin pagos extra.</span></div></li>
+  </ul>
+</div>
+
+<!-- ============ SERVICIOS ============ -->
+<section class="section" id="servicios">
+  <div class="wrap">
+    <header class="sec-head sec-head--split">
+      <div>
+        <p class="kicker reveal">01 — Servicios</p>
+        <h2 data-split>Lo que hacemos</h2>
+      </div>
+      <p class="sec-lead reveal">Soluciones simples y bien terminadas para que tu negocio tenga presencia online y reciba pedidos de forma ordenada.</p>
+    </header>
+
+    <div class="services">
+      <article class="svc reveal">
+        <div class="svc__ico draw"><svg><use href="#s-menu"/></svg></div>
+        <p class="svc__tag mono">Gastronomía</p>
+        <h3>Menú digital</h3>
+        <p>Carta online por categorías, con fotos, horarios, ubicación y código QR para las mesas. Incluye carrito y pedido armado directo a tu WhatsApp.</p>
+        <ul class="svc__list"><li>QR para imprimir</li><li>Delivery o retiro</li><li>Horario de atención automático</li></ul>
+        <a class="svc__link" data-wa="Hola, quisiera consultar por un menú digital para mi local.">Consultar <svg><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="svc svc--feat reveal">
+        <div class="svc__ico draw"><svg><use href="#s-web"/></svg></div>
+        <p class="svc__tag mono">Presencia online</p>
+        <h3>Web del negocio</h3>
+        <p>Sitio completo con portada, galería y presentación de tu negocio. Diseñado con tu identidad, rápido y preparado para aparecer en Google.</p>
+        <ul class="svc__list"><li>Diseño 100% a medida</li><li>Adaptado a celular y computadora</li><li>Preparado para Google</li></ul>
+        <a class="svc__link" data-wa="Hola, quisiera consultar por una página web para mi negocio.">Consultar <svg><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="svc reveal">
+        <div class="svc__ico draw"><svg><use href="#s-care"/></svg></div>
+        <p class="svc__tag mono">Mensual · aparte de las cuotas</p>
+        <h3>Mantenimiento</h3>
+        <p>Nos ocupamos de que tu sitio siga online y actualizado: hosting, dominio propio y cambios de precios, productos u horarios.</p>
+        <ul class="svc__list"><li>Hosting incluido</li><li>Dominio .com.ar a tu nombre</li><li>Hasta 5 cambios por mes</li></ul>
+        <a class="svc__link" data-wa="Hola, quisiera consultar por el servicio de mantenimiento.">Consultar <svg><use href="#i-arrow"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROYECTOS ============ -->
+<section class="section section--alt" id="proyectos">
+  <div class="wrap">
+    <header class="sec-head sec-head--split">
+      <div>
+        <p class="kicker reveal">02 — Proyectos</p>
+        <h2 data-split>Trabajos realizados</h2>
+      </div>
+      <p class="sec-lead reveal">Negocios de Oberá que ya reciben pedidos con su web. Podés recorrer cada sitio completo en versión computadora y celular.</p>
+    </header>
+    <div class="projects" id="projects"><!-- generado desde app.js (PROYECTOS) --></div>
+  </div>
+</section>
+
+<!-- ============ DEMO ============ -->
+<section class="section" id="demo">
+  <div class="wrap demo">
+    <div class="demo__copy">
+      <p class="kicker reveal">03 — Cómo funciona</p>
+      <h2 data-split>Pedidos ordenados, directo a tu WhatsApp</h2>
+      <p class="sec-lead reveal">Agregá productos como lo haría un cliente. El pedido se arma solo, con el detalle y el total, y llega al WhatsApp del local listo para confirmar.</p>
+      <div class="demo__menu" id="demoMenu" aria-label="Menú de ejemplo"><!-- generado por app.js --></div>
+      <div class="demo__opts reveal">
+        <div class="seg" role="radiogroup" aria-label="Forma de entrega">
+          <button class="is-on" role="radio" aria-checked="true" data-entrega="Delivery"><svg><use href="#i-scooter"/></svg>Delivery</button>
+          <button role="radio" aria-checked="false" data-entrega="Retiro en el local"><svg><use href="#i-store"/></svg>Retiro</button>
+        </div>
+        <button class="btn btn--ghost btn--sm" id="demoReset">Vaciar</button>
+      </div>
+    </div>
+
+    <div class="demo__phone reveal">
+      <div class="phone phone--chat">
+        <div class="phone__notch"></div>
+        <div class="chat">
+          <div class="chat__head">
+            <div class="chat__av"><svg><use href="#f-burger"/></svg></div>
+            <div class="chat__name"><img src="assets/img/miniburg-logo.png" alt="MiniBURG" width="480" height="85"><small>en línea</small></div>
+          </div>
+          <div class="chat__body" id="chatBody">
+            <div class="chat__day">HOY</div>
+            <div class="bubble bubble--out" id="orderBubble" aria-live="polite"></div>
+            <div class="typing" id="typing" hidden><i></i><i></i><i></i></div>
+            <div class="bubble bubble--in" id="replyBubble" hidden>¡Recibido! Sale en 30 minutos.<time>21:15</time></div>
+          </div>
+          <div class="chat__input"><span>Mensaje</span><i><svg><use href="#i-wa"/></svg></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESO ============ -->
+<section class="section section--alt" id="proceso">
+  <div class="wrap">
+    <header class="sec-head sec-head--split">
+      <div>
+        <p class="kicker reveal">04 — Proceso</p>
+        <h2 data-split>Cómo trabajamos</h2>
+      </div>
+      <p class="sec-lead reveal">Un proceso simple y con fechas claras. Vos nos contás cómo es tu negocio y nosotros nos encargamos de la parte técnica.</p>
+    </header>
+    <ol class="steps" id="steps">
+      <li class="step reveal"><span class="step__n mono">01</span><h3>Reunión inicial</h3><p>Conversamos por WhatsApp o en persona sobre tu negocio y te recomendamos el plan adecuado.</p><span class="step__t mono">Día 1</span></li>
+      <li class="step reveal"><span class="step__n mono">02</span><h3>Diseño</h3><p>Preparamos la propuesta con tu logo, colores y fotos. La revisás y la aprobás antes de continuar.</p><span class="step__t mono">Días 2 a 4</span></li>
+      <li class="step reveal"><span class="step__n mono">03</span><h3>Desarrollo</h3><p>Construimos el sitio con código propio, rápido y pensado primero para el celular.</p><span class="step__t mono">Días 5 a 10</span></li>
+      <li class="step reveal"><span class="step__n mono">04</span><h3>Entrega</h3><p>Te entregamos el enlace, el código QR y una guía simple de uso. Si lo necesitás, seguimos con el mantenimiento.</p><span class="step__t mono">Publicación</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ PLANES ============ -->
+<section class="section" id="planes">
+  <div class="wrap">
+    <header class="sec-head sec-head--center">
+      <p class="kicker reveal">05 — Planes</p>
+      <h2 data-split>Planes y precios</h2>
+      <p class="sec-lead reveal">Pagás <b>12 cuotas mensuales fijas</b> y la web es <b>100% tuya</b>. Después del año no pagás nada más. El hosting, el dominio y los cambios se contratan aparte, con el mantenimiento mensual.</p>
+    </header>
+    <div class="plans">
+      <article class="plan reveal">
+        <p class="plan__tag mono">01</p><h3>Carta</h3>
+        <p class="plan__for">Para locales que quieren dejar el menú en papel.</p>
+        <p class="plan__price"><span class="mono">$<b data-count="20000">20.000</b></span><small>/ mes<br>12 cuotas</small></p>
+        <p class="plan__time mono">Entrega en 3 a 5 días</p>
+        <ul><li>Menú por categorías</li><li>Horarios y ubicación</li><li>Botón de WhatsApp</li><li>QR para imprimir</li></ul>
+        <a class="btn btn--ghost" data-wa="Hola, quisiera consultar por el plan Carta (12 cuotas de $20.000).">Consultar</a>
+      </article>
+      <article class="plan plan--feat reveal">
+        <span class="plan__badge mono">Recomendado</span>
+        <p class="plan__tag mono">02</p><h3>Carta + Pedidos</h3>
+        <p class="plan__for">Para locales con delivery o retiro.</p>
+        <p class="plan__price"><span class="mono">$<b data-count="35000">35.000</b></span><small>/ mes<br>12 cuotas</small></p>
+        <p class="plan__time mono">Entrega en 5 a 7 días</p>
+        <ul><li>Todo lo del plan Carta</li><li>Carrito de compras</li><li>Delivery o retiro</li><li>Pedido armado por WhatsApp</li></ul>
+        <a class="btn btn--mint" data-wa="Hola, quisiera consultar por el plan Carta + Pedidos (12 cuotas de $35.000).">Consultar</a>
+      </article>
+      <article class="plan reveal">
+        <p class="plan__tag mono">03</p><h3>Web del negocio</h3>
+        <p class="plan__for">Para comercios que buscan una presencia completa.</p>
+        <p class="plan__price"><span class="mono">$<b data-count="50000">50.000</b></span><small>/ mes<br>12 cuotas</small></p>
+        <p class="plan__time mono">Entrega en 10 a 15 días</p>
+        <ul><li>Todo lo anterior</li><li>Portada y galería</li><li>Presentación del negocio</li><li>Preparada para Google</li></ul>
+        <a class="btn btn--ghost" data-wa="Hola, quisiera consultar por el plan Web del negocio (12 cuotas de $50.000).">Consultar</a>
+      </article>
+    </div>
+    <ul class="plan-incl reveal">
+      <li>12 cuotas y la web es tuya</li><li>Sin comisión por pedido</li><li>Hosting, dominio y cambios: con el mantenimiento</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ NOSOTROS ============ -->
+<section class="section section--alt" id="nosotros">
+  <div class="wrap about">
+    <div class="about__copy">
+      <p class="kicker reveal">06 — Nosotros</p>
+      <h2 data-split>Quiénes somos</h2>
+      <p class="sec-lead reveal">Somos un estudio de desarrollo web de Oberá, Misiones. Nuestro nombre, <b>teko</b>, es una palabra guaraní que significa <b>modo de ser, forma de vida, cultura</b>. Cada negocio tiene la suya, y nuestro trabajo es llevarla a lo digital sin que pierda su esencia.</p>
+      <ul class="values">
+        <li class="reveal"><b>Claridad.</b> Sin jerga técnica que no necesitás.</li>
+        <li class="reveal"><b>Resultados.</b> Mostramos trabajos terminados, no promesas.</li>
+      </ul>
+    </div>
+    <div class="team">
+      <article class="member reveal">
+        <div class="member__img"><img src="assets/img/dahiara.webp" alt="Dahiara De Los Santos" width="480" height="600"></div>
+        <div class="member__info"><h3>Dahiara De Los Santos</h3><p class="mono">Diseño e identidad</p><span>Programa desde los 15 años. Diseña cada proyecto para que refleje la identidad del negocio.</span></div>
+      </article>
+      <article class="member reveal">
+        <div class="member__img"><img src="assets/img/octavio.webp" alt="Octavio Paulus" width="480" height="600"></div>
+        <div class="member__info"><h3>Octavio Paulus</h3><p class="mono">Desarrollo y publicación</p><span>Primera mención honorífica en un concurso nacional de datos de la UdeSA.</span></div>
+      </article>
+      <p class="team__note mono reveal">Estudiantes de Ingeniería en Computación · UNaM</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PREGUNTAS ============ -->
+<section class="section" id="faq">
+  <div class="wrap faq">
+    <header class="sec-head">
+      <p class="kicker reveal">07 — Preguntas frecuentes</p>
+      <h2 data-split>Preguntas frecuentes</h2>
+    </header>
+    <div class="faq__list">
+      <details class="qa reveal"><summary>¿Necesito conocimientos técnicos para usar la web?<i><svg><use href="#i-plus"/></svg></i></summary><div><p>No. Te entregamos el sitio funcionando y te explicamos su uso en pocos minutos. Si necesitás cambios, nos escribís y nos encargamos nosotros.</p></div></details>
+      <details class="qa reveal"><summary>¿Cobran comisión por cada pedido?<i><svg><use href="#i-plus"/></svg></i></summary><div><p>No. Pagás 12 cuotas fijas por la web. Los pedidos llegan directo a tu WhatsApp y el total de cada venta es tuyo.</p></div></details>
+      <details class="qa reveal"><summary>¿Qué pasa al terminar de pagar las cuotas?<i><svg><use href="#i-plus"/></svg></i></summary><div><p>La web es 100% tuya y no pagás nada más por ella. El hosting, el dominio y los cambios se contratan siempre aparte, con el mantenimiento mensual, durante el año de cuotas y después.</p></div></details>
+      <details class="qa reveal"><summary>¿Cuánto tiempo lleva el desarrollo?<i><svg><use href="#i-plus"/></svg></i></summary><div><p>Un menú digital se entrega en 3 a 7 días y una web completa en 10 a 15 días. Los plazos corren desde que recibimos la carta, los precios y el logo.</p></div></details>
+      <details class="qa reveal"><summary>¿El dominio queda a mi nombre?<i><svg><use href="#i-plus"/></svg></i></summary><div><p>Sí. Con el mantenimiento registramos tu dominio <span class="mono">.com.ar</span> a tu nombre, y queda siempre tuyo.</p></div></details>
+      <details class="qa reveal"><summary>¿Trabajan solo en Oberá?<i><svg><use href="#i-plus"/></svg></i></summary><div><p>Estamos en Oberá, Misiones, y trabajamos con negocios de cualquier lugar. Todo se puede coordinar por WhatsApp.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="section section--contact" id="contacto">
+  <div class="wrap contact">
+    <div class="contact__copy">
+      <p class="kicker reveal">08 — Contacto</p>
+      <h2 data-split>Hablemos de tu proyecto</h2>
+      <p class="sec-lead reveal">Completá el formulario y te respondemos por WhatsApp. La consulta no tiene costo ni compromiso.</p>
+      <div class="contact__cards">
+        <a class="ccard reveal" data-wa="Hola, quisiera hacer una consulta."><span class="ccard__ico ccard__ico--wa"><svg><use href="#i-wa"/></svg></span><span><small>WhatsApp</small><b id="waLabel">Escribinos</b></span><svg class="ccard__go"><use href="#i-arrow"/></svg></a>
+        <a class="ccard reveal" data-ig><span class="ccard__ico"><svg><use href="#i-ig"/></svg></span><span><small>Instagram</small><b id="igLabel">@teko.software</b></span><svg class="ccard__go"><use href="#i-ext"/></svg></a>
+        <a class="ccard ccard--full reveal" data-mail><span class="ccard__ico"><svg><use href="#i-mail"/></svg></span><span><small>Correo electrónico · Oberá, Misiones</small><b id="mailLabel">tekosoftware@gmail.com</b></span><svg class="ccard__go"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+
+    <form class="form reveal" id="form" novalidate>
+      <div class="form__bar"><b>Solicitud de presupuesto</b></div>
+      <div class="form__body">
+        <label class="field"><span>Nombre</span><input name="nombre" required autocomplete="name" placeholder="Tu nombre"></label>
+        <label class="field"><span>Negocio</span><input name="negocio" autocomplete="organization" placeholder="Nombre de tu negocio"></label>
+        <fieldset class="field">
+          <legend>Plan de interés</legend>
+          <div class="pills">
+            <label><input type="checkbox" name="servicio" value="Carta"><span>Carta</span></label>
+            <label><input type="checkbox" name="servicio" value="Carta + Pedidos" checked><span>Carta + Pedidos</span></label>
+            <label><input type="checkbox" name="servicio" value="Web del negocio"><span>Web del negocio</span></label>
+            <label><input type="checkbox" name="servicio" value="Todavía no lo sé"><span>Todavía no lo sé</span></label>
+          </div>
+        </fieldset>
+        <label class="field"><span>Mensaje <em>(opcional)</em></span><textarea name="mensaje" rows="3" placeholder="Contanos brevemente sobre tu negocio y para cuándo lo necesitás."></textarea></label>
+        <p class="form__err" id="formErr" role="alert"></p>
+        <button class="btn btn--mint btn--lg btn--block" type="submit"><svg><use href="#i-wa"/></svg>Enviar consulta por WhatsApp</button>
+        <p class="form__hint">Se abre WhatsApp con tu mensaje ya escrito.</p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ============ PIE ============ -->
+<footer class="footer">
+  <div class="wrap footer__in">
+    <div class="footer__brand">
+      <img src="assets/img/logo.svg" alt="teko software" width="160" height="65" loading="lazy">
+      <p class="mono footer__slogan">Software a tu modo.</p>
+    </div>
+    <nav class="footer__nav" aria-label="Secciones">
+      <a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#proceso">Proceso</a><a href="#planes">Planes</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a>
+    </nav>
+    <div class="footer__social">
+      <a data-wa aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+      <a data-ig aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+      <a data-mail aria-label="Correo electrónico"><svg><use href="#i-mail"/></svg></a>
+    </div>
+  </div>
+  <div class="wrap footer__bottom"><span>© <span id="year">2026</span> teko software · Oberá, Misiones</span><span>Desarrollo web para negocios</span></div>
+</footer>
+
+<a class="wa-float" data-wa="Hola, quisiera solicitar un presupuesto para una página web." aria-label="Escribinos por WhatsApp"><svg><use href="#i-wa"/></svg><span>Escribinos</span></a>
+
+<!-- ============ VISOR DE PROYECTO ============ -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+  <div class="modal__bg" data-close></div>
+  <div class="modal__box">
+    <button class="modal__x" data-close aria-label="Cerrar"><svg><use href="#i-x"/></svg></button>
+    <div class="modal__view">
+      <div class="seg seg--sm" id="mSeg" role="radiogroup" aria-label="Vista">
+        <button class="is-on" role="radio" aria-checked="true" data-view="desktop"><svg><use href="#i-desk"/></svg>Computadora</button>
+        <button role="radio" aria-checked="false" data-view="mobile"><svg><use href="#i-phone"/></svg>Celular</button>
+      </div>
+      <div class="modal__frame" id="mFrame"></div>
+      <p class="modal__hint"><span class="modal__mouse"></span>Deslizá dentro de la pantalla para recorrer la página completa</p>
+    </div>
+    <aside class="modal__info">
+      <p class="kicker" id="mKicker"></p>
+      <h3 id="mTitle"></h3>
+      <p id="mDesc"></p>
+      <ul class="tags" id="mTags"></ul>
+      <div class="modal__ctas" id="mCtas"></div>
+    </aside>
+  </div>
+</div>
+
+<script src="app.js?v=20261207170630"></script>
+</body>
+</html>
