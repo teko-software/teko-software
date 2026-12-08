@@ -486,6 +486,9 @@ p.kicker.intro{display:flex}
 .wa-float:hover span{opacity:1;translate:0 -50%}
 .wa-float.is-hidden{opacity:0;pointer-events:none;translate:0 20px}
 
+.has-badge .wa-float{bottom:84px}
+.has-badge .footer{padding-bottom:110px}
+
 /* ---------- Visor de proyecto ---------- */
 .modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px}
 .modal[hidden]{display:none}
@@ -602,6 +605,8 @@ body.is-locked{overflow:hidden}
   .form__body{padding:20px}
   .wa-float{right:16px;bottom:16px;width:56px;height:56px}
   .footer{padding-bottom:96px}
+  .has-badge .wa-float{bottom:80px}
+  .has-badge .footer{padding-bottom:170px}
   .wa-float svg{width:28px;height:28px}
   .wa-float span{display:none}
   .bignum{top:20px;font-size:150px}

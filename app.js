@@ -74,6 +74,11 @@ if (CONFIG.whatsapp) {
 }
 $('#year').textContent = new Date().getFullYear();
 
+/* ---------- Insignia de Netlify ----------
+   En el plan gratuito, Netlify agrega "Powered by Netlify" abajo a la derecha (200×64 px).
+   Cuando el sitio se ve desde netlify.app, el botón de WhatsApp sube para no quedar tapado. */
+if (/\.netlify\.app$/.test(location.hostname)) document.documentElement.classList.add('has-badge');
+
 /* ---------- Navegación ---------- */
 const nav = $('#nav'), progress = $('#progress'), burger = $('#burger'), links = $('#navLinks');
 function setMenu(open) {
