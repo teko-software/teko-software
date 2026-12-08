@@ -449,7 +449,7 @@ class TestResponsive(unittest.TestCase):
                 page.wait_for_timeout(2500)   # animaciones de entrada terminadas
                 self.assertFalse(page.evaluate("document.documentElement.scrollWidth > innerWidth"),
                                  "aparece scroll horizontal")
-                lap, ph = page.locator(".laptop").bounding_box(), page.locator(".phone--hero").bounding_box()
+                lap, ph = page.locator(".hero__show .pfeat__desk").bounding_box(), page.locator(".hero__show .pfeat__mob").bounding_box()
                 self.assertFalse(boxes_overlap(lap, ph), "en la portada la compu y el celu se superponen")
                 scroll_all(page)
                 for i in (1, 2):

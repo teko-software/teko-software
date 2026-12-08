@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="styles.css?v=20261207170630">
+<link rel="stylesheet" href="styles.css?v=20261207210005">
 </head>
 <body>
 
@@ -104,13 +104,10 @@
     </div>
 
     <div class="hero__stage" id="stage" aria-label="Proyectos de teko en computadora y celular">
-      <div class="laptop intro-pop" style="--i:3">
-        <div class="laptop__screen"><div class="laptop__bar"><i></i><i></i><i></i><span>MiniBURG</span></div><div class="laptop__view"><img class="autopan" src="assets/img/full/miniburg-desktop-0.webp" alt="Página de MiniBURG en computadora"></div></div>
-        <div class="laptop__base"></div>
-      </div>
-      <div class="phone phone--hero intro-pop" style="--i:5">
-        <div class="phone__notch"></div>
-        <div class="phone__screen"><img class="autopan" style="animation-delay:3.4s" src="assets/img/coffeebreak-mobile-thumb.webp" alt="Página de Coffee Break en celular"></div>
+      <!-- Mismo formato que las tarjetas de Proyectos: ventana de computadora y celular sobre un panel -->
+      <div class="pfeat__media hero__show intro-pop" style="--i:3">
+        <div class="pfeat__desk"><div class="laptop__bar"><i></i><i></i><i></i><span>Coffee Break</span></div><div class="scr"><img src="assets/img/full/coffeebreak-desktop-0.webp" alt="Página de Coffee Break en computadora"></div></div>
+        <div class="pfeat__mob"><div class="scr"><img src="assets/img/coffeebreak-mobile-thumb.webp" alt="Página de Coffee Break en celular"></div></div>
       </div>
     </div>
   </div>
@@ -296,7 +293,7 @@
       </article>
       <article class="member reveal">
         <div class="member__img"><img src="assets/img/octavio.webp" alt="Octavio Paulus" width="480" height="600"></div>
-        <div class="member__info"><h3>Octavio Paulus</h3><p class="mono">Desarrollo y publicación</p><span>Primera mención honorífica en un concurso nacional de datos de la UdeSA.</span></div>
+        <div class="member__info"><h3>Octavio Paulus</h3><p class="mono">Desarrollo y soporte técnico</p><span>Primera mención honorífica en un concurso nacional de datos, con un sitio web que desarrolló él mismo.</span></div>
       </article>
       <p class="team__note mono reveal">Estudiantes de Ingeniería en Computación · UNaM</p>
     </div>
@@ -361,21 +358,20 @@
 
 <!-- ============ PIE ============ -->
 <footer class="footer">
-  <div class="wrap footer__in">
-    <div class="footer__brand">
-      <img src="assets/img/logo.svg" alt="teko software" width="160" height="65" loading="lazy">
-      <p class="mono footer__slogan">Software a tu modo.</p>
+  <div class="wrap footer__center">
+    <img class="footer__logo" src="assets/img/logo.svg" alt="teko software" width="190" height="77" loading="lazy">
+    <p class="footer__slogan">“Software a tu modo.”</p>
+    <p class="footer__tag">Estudio de desarrollo web · Oberá, Misiones</p>
+    <div class="footer__social">
+      <a data-ig aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+      <a data-wa aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+      <a data-mail aria-label="Correo electrónico"><svg><use href="#i-mail"/></svg></a>
     </div>
     <nav class="footer__nav" aria-label="Secciones">
       <a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#proceso">Proceso</a><a href="#planes">Planes</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a>
     </nav>
-    <div class="footer__social">
-      <a data-wa aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
-      <a data-ig aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
-      <a data-mail aria-label="Correo electrónico"><svg><use href="#i-mail"/></svg></a>
-    </div>
+    <p class="footer__credit">© <span id="year">2026</span> teko software · Diseñado y desarrollado por <a data-ig>teko software</a></p>
   </div>
-  <div class="wrap footer__bottom"><span>© <span id="year">2026</span> teko software · Oberá, Misiones</span><span>Desarrollo web para negocios</span></div>
 </footer>
 
 <a class="wa-float" data-wa="Hola, quisiera solicitar un presupuesto para una página web." aria-label="Escribinos por WhatsApp"><svg><use href="#i-wa"/></svg><span>Escribinos</span></a>
@@ -403,6 +399,6 @@
   </div>
 </div>
 
-<script src="app.js?v=20261207170630"></script>
+<script src="app.js?v=20261207210005"></script>
 </body>
 </html>

@@ -143,7 +143,9 @@ p.kicker.intro{display:flex}
 .hero__stats b{font-size:26px;font-weight:500;color:var(--blanco);font-variant-numeric:tabular-nums}
 .hero__stats > li > span{font-size:12.5px;line-height:1.35;color:var(--mute)}
 
-.hero__stage{position:relative;height:540px;perspective:1600px}
+.hero__stage{position:relative}
+.pfeat__media.hero__show{clip-path:none;cursor:default;border:1px solid var(--line);box-shadow:0 50px 100px -50px rgba(0,0,0,.9)}
+.hero__show .pfeat__desk,.hero__show .pfeat__mob{transform:none}
 .hero__stage .tilt{transition:transform .9s var(--ease)}
 .laptop{position:absolute;right:0;top:48px;width:73%}
 .laptop__screen{background:#04100d;border:10px solid #0a1f19;border-bottom-width:12px;border-radius:16px 16px 4px 4px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.75),0 0 0 1px var(--line2)}
@@ -454,19 +456,23 @@ p.kicker.intro{display:flex}
 .form__err:empty{display:none}
 .form__hint{font-size:12.5px;color:var(--mute);text-align:center;margin-top:-6px}
 
-/* ---------- Footer ---------- */
-.footer{background:var(--deep);border-top:1px solid var(--line);padding:56px 0 28px}
-.footer__in{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-bottom:30px;border-bottom:1px solid var(--line)}
-.footer__brand img{width:160px}
-.footer__slogan{font-size:13px;color:var(--arena);margin-top:6px;padding-left:12px}
-.footer__nav{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14.5px;color:var(--mute)}
+/* ---------- Pie de página ---------- */
+.footer{position:relative;background:var(--deep);padding:84px 0 34px;text-align:center}
+.footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--menta) 50%,transparent);opacity:.55}
+.footer__center{display:flex;flex-direction:column;align-items:center}
+.footer__logo{width:190px;margin-bottom:18px}
+.footer__slogan{font-size:20px;font-weight:500;color:var(--arena);letter-spacing:-.01em}
+.footer__tag{margin-top:6px;font-size:14px;color:var(--mute)}
+.footer__social{display:flex;justify-content:center;gap:12px;margin:26px 0 22px}
+.footer__social a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line2);color:var(--blanco);transition:background .3s,color .3s,border-color .3s}
+.footer__social a:hover{background:var(--menta);color:var(--selva);border-color:var(--menta)}
+.footer__social svg{width:20px;height:20px}
+.footer__nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 22px;font-size:14.5px;color:var(--mute)}
 .footer__nav a{display:inline-block;padding:10px 2px;transition:color .3s}
 .footer__nav a:hover{color:var(--menta)}
-.footer__social{display:flex;gap:10px}
-.footer__social a{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line2);color:var(--blanco);transition:background .3s,color .3s,border-color .3s,transform .4s var(--spring)}
-.footer__social a:hover{background:var(--menta);color:var(--selva);border-color:var(--menta)}
-.footer__social svg{width:19px;height:19px}
-.footer__bottom{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:22px;font-size:12px;color:#6f9486}
+.footer__credit{width:100%;max-width:640px;margin-top:26px;padding-top:22px;border-top:1px solid var(--line);font-size:13.5px;color:var(--mute)}
+.footer__credit a{display:inline-block;padding:6px 0;color:var(--arena);font-weight:600;text-decoration:underline;text-decoration-color:rgba(232,216,180,.45);text-underline-offset:4px;transition:color .3s}
+.footer__credit a:hover{color:var(--menta)}
 
 /* ---------- WhatsApp flotante ---------- */
 .wa-float{position:fixed;right:22px;bottom:22px;z-index:40;display:grid;place-items:center;width:60px;height:60px;padding:0;border-radius:50%;background:var(--menta);color:var(--selva);box-shadow:0 18px 40px -12px rgba(94,230,168,.55);transition:scale .4s var(--spring),translate .4s var(--ease),opacity .4s;animation:waIn .8s var(--spring) 1.8s backwards}
@@ -542,7 +548,7 @@ body.is-locked{overflow:hidden}
   .nav__logo img{width:128px}
   .hero{padding-top:calc(var(--nav-h) + 28px)}
   .hero__in{grid-template-columns:1fr;gap:40px}
-  .hero__stage{height:auto;aspect-ratio:1/.82;max-width:620px;width:100%;margin-inline:auto}
+  .hero__stage{max-width:620px;width:100%;margin-inline:auto}
   .services{grid-template-columns:1fr 1fr}
   .services .svc:last-child{grid-column:1/-1}
   .plans{grid-template-columns:1fr;max-width:480px}
@@ -576,7 +582,6 @@ body.is-locked{overflow:hidden}
   .hero__stats{gap:16px}
   .hero__stats li{padding-left:12px}
   .hero__stats b{font-size:21px}
-  .hero__stage{aspect-ratio:1/.78}
   .laptop{width:68%;left:0;right:auto;top:10%}
   .phone--hero{width:25%;left:auto;right:0;bottom:0;border-width:5px;border-radius:22px}
   .phone--hero .phone__notch{height:12px;top:5px}
@@ -596,6 +601,7 @@ body.is-locked{overflow:hidden}
   .member span{font-size:13px}
   .form__body{padding:20px}
   .wa-float{right:16px;bottom:16px;width:56px;height:56px}
+  .footer{padding-bottom:96px}
   .wa-float svg{width:28px;height:28px}
   .wa-float span{display:none}
   .bignum{top:20px;font-size:150px}
