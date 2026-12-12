@@ -38,10 +38,9 @@
   "sameAs": ["https://instagram.com/teko.software", "https://www.tiktok.com/@teko.software"]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="styles.css?v=20261212160000">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=20261212180000">
 </head>
 <body>
 
@@ -102,7 +101,7 @@
     </nav>
     <div class="nav__right">
       <a class="icon-btn" data-ig aria-label="Instagram de teko software"><svg><use href="#i-ig"/></svg></a>
-      <a class="btn btn--sm btn--mint" data-wa="Hola, quisiera solicitar un presupuesto para una página web."><svg><use href="#i-wa"/></svg><span>Solicitar presupuesto</span></a>
+      <a class="btn btn--sm btn--mint" data-wa="Hola, quisiera solicitar un presupuesto para una página web." aria-label="Solicitar presupuesto por WhatsApp"><svg><use href="#i-wa"/></svg><span>Solicitar presupuesto</span></a>
       <button class="nav__burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><svg><use href="#i-menu"/></svg></button>
     </div>
   </div>
@@ -135,8 +134,8 @@
     <div class="hero__stage" id="stage" aria-label="Coffee Break en computadora y MiniBURG en celular">
       <!-- Mismo formato que las tarjetas de Proyectos: ventana de computadora y celular sobre un panel -->
       <div class="pfeat__media hero__show intro-pop" style="--i:3">
-        <div class="pfeat__desk"><div class="laptop__bar"><i></i><i></i><i></i><span>Coffee Break</span></div><div class="scr"><img src="assets/img/full/coffeebreak-desktop-0.webp" alt="Página de Coffee Break en computadora"></div></div>
-        <div class="pfeat__mob"><div class="scr"><img src="assets/img/miniburg-mobile-thumb.webp" alt="Página de MiniBURG en celular"></div></div>
+        <div class="pfeat__desk"><div class="laptop__bar"><i></i><i></i><i></i><span>Coffee Break</span></div><div class="scr"><img src="assets/img/coffeebreak-desktop-hero.webp" alt="Página de Coffee Break en computadora" width="840" height="1750" fetchpriority="high"></div></div>
+        <div class="pfeat__mob"><div class="scr"><img src="assets/img/miniburg-mobile-hero.webp" alt="Página de MiniBURG en celular" width="200" height="1231"></div></div>
       </div>
     </div>
   </div>
@@ -394,6 +393,7 @@
       <a data-mail aria-label="Correo electrónico"><svg><use href="#i-mail"/></svg></a>
     </div>
     <p class="footer__small">© <span id="year">2026</span> Teko Software · Estudio de desarrollo web en Oberá, Misiones.</p>
+    <p class="footer__small footer__privacy">Privacidad: esta web no usa cookies. Contamos visitas de forma anónima y el formulario solo abre WhatsApp; no guardamos tus datos.</p>
     <p class="footer__credit">Desarrollado por <a data-ig>Teko Software</a></p>
   </div>
 </footer>
@@ -423,6 +423,6 @@
   </div>
 </div>
 
-<script src="app.js?v=20261212170000"></script>
+<script src="app.js?v=20261212180000"></script>
 </body>
 </html>
