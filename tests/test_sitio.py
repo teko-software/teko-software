@@ -234,12 +234,21 @@ class TestContacto(unittest.TestCase):
         mail = set(self.page.evaluate("[...document.querySelectorAll('[data-mail]')].map(a=>a.href)"))
         self.assertEqual(mail, {"mailto:tekosoftware@gmail.com"})
 
-    def test_precios_de_los_planes(self):
-        prices = self.page.evaluate("[...document.querySelectorAll('.plan__price b')].map(b=>b.dataset.count)")
-        self.assertEqual(prices, ["20000", "35000", "50000"])
+    def test_planes_sin_precios(self):
+        # Por ahora los planes se muestran sin precio (se consulta por WhatsApp)
+        self.assertEqual(self.page.locator(".plan__price").count(), 0)
+        self.assertNotIn("$", self.page.inner_text(".plans"))
         msgs = [wa_text(h) for h in self.page.evaluate("[...document.querySelectorAll('.plan [data-wa]')].map(a=>a.href)")]
-        for msg, price in zip(msgs, ("20.000", "35.000", "50.000")):
-            self.assertIn(f"12 cuotas de ${price}", msg)
+        self.assertEqual(len(msgs), 3)
+        for msg, plan in zip(msgs, ("Carta", "Carta + Pedidos", "Web del negocio")):
+            self.assertIn(f"el plan {plan}.", msg)
+            self.assertNotIn("$", msg)
+
+    def test_abono_mensual_sin_cuotas(self):
+        # El esquema es un abono mensual con mantenimiento incluido, no 12 cuotas
+        html = self.page.content().lower()
+        self.assertNotIn("cuota", html)
+        self.assertIn("abono mensual", self.page.inner_text("#planes").lower())
 
     def test_plan_a_medida_y_dominio_fuera_de_planes(self):
         plans = self.page.inner_text(".plans")

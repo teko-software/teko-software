@@ -5,7 +5,7 @@
 const CONFIG = {
   // Número de WhatsApp con código de país, sin + ni espacios.
   // Ahora es un número de prueba; reemplazalo por el de teko cuando lo tengan.
-  whatsapp: '5493757528620',
+  whatsapp: '5493755667130',
   instagram: 'teko.software',
   email: 'tekosoftware@gmail.com',
 };
