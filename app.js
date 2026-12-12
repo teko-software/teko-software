@@ -6,6 +6,7 @@ const CONFIG = {
   // Número de WhatsApp con código de país, sin + ni espacios.
   whatsapp: '5493755667130',
   instagram: 'teko.software',
+  tiktok: 'teko.software',
   email: 'tekosoftware@gmail.com',
 };
 
@@ -62,6 +63,7 @@ function bindContactLinks(root = document) {
     a.target = '_blank'; a.rel = 'noopener';
   });
   $$('[data-ig]', root).forEach(a => { a.href = `https://instagram.com/${CONFIG.instagram}`; a.target = '_blank'; a.rel = 'noopener'; });
+  $$('[data-tt]', root).forEach(a => { a.href = `https://www.tiktok.com/@${CONFIG.tiktok}`; a.target = '_blank'; a.rel = 'noopener'; });
   $$('[data-mail]', root).forEach(a => { a.href = `mailto:${CONFIG.email}`; });
 }
 bindContactLinks();
