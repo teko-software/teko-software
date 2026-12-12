@@ -4,7 +4,6 @@
    ========================================================== */
 const CONFIG = {
   // Número de WhatsApp con código de país, sin + ni espacios.
-  // Ahora es un número de prueba; reemplazalo por el de teko cuando lo tengan.
   whatsapp: '5493755667130',
   instagram: 'teko.software',
   email: 'tekosoftware@gmail.com',
@@ -17,7 +16,7 @@ const PROYECTOS = [
     id: 'coffeebreak',
     nombre: 'Coffee Break',
     rubro: 'Cafetería & confitería',
-    estado: 'Proyecto real',
+    estado: 'Propuesta para el local',
     resumen: 'Web completa con carta por categorías y buscador, combos, cumpleaños, estado abierto o cerrado y pedido directo por WhatsApp.',
     detalle: 'Una web cálida como el local: portada con fotos propias, menú por categorías con buscador, combos, “Sorpresa Break”, reservas de cumpleaños y un horario que avisa solo si está abierto o cerrado. El carrito arma el pedido y lo manda por WhatsApp.',
     tags: ['Web del negocio', 'Carta digital', 'Carrito', 'WhatsApp', 'Reservas'],
@@ -29,7 +28,7 @@ const PROYECTOS = [
     id: 'miniburg',
     nombre: 'MiniBURG',
     rubro: 'Hamburguesería',
-    estado: 'Proyecto real',
+    estado: 'Propuesta para el local',
     resumen: 'Página a medida con armador de packs, combos, carrito y pedido por WhatsApp, con toda la fuerza de la marca.',
     detalle: 'Identidad fuerte, colores de la marca y fotos de producto en primer plano. Incluye las minis, combos y un armador de packs que calcula el precio solo. El pedido llega al WhatsApp del local ordenado y con el total.',
     tags: ['Diseño a medida', 'Armador de packs', 'Carrito', 'WhatsApp'],
@@ -175,11 +174,11 @@ function countUp(el) {
   requestAnimationFrame(step);
 }
 
-/* ---------- Pantalla de carga: espera fuentes e imágenes antes de mostrar la página ---------- */
+/* ---------- Pantalla de carga: espera las fuentes y las imágenes de la portada (lo demás carga después) ---------- */
 document.documentElement.classList.add('is-loading');
 function startLoader() {
   const box = $('#loader'), bar = $('#loaderBar'), pct = $('#loaderPct');
-  const imgs = $$('img').filter(i => i.loading !== 'lazy');
+  const imgs = $$('.nav img, .hero img');
   const tasks = imgs.map(img => img.complete ? Promise.resolve() : new Promise(r => { img.addEventListener('load', r, { once: true }); img.addEventListener('error', r, { once: true }); }));
   if (document.fonts?.ready) tasks.push(document.fonts.ready);
   let done = 0, shown = 0;
@@ -195,17 +194,17 @@ function startLoader() {
       document.documentElement.classList.remove('is-loading');
       document.body.classList.add('is-ready');
       setTimeout(() => $$('.hero__stats [data-count]').forEach(countUp), 900);
-      setTimeout(() => box.remove(), 1200);
-    }, 250);
+      setTimeout(() => box.remove(), 700);
+    }, 120);
   };
   (function tick() {
     if (finished) return;
     const target = done / total;
-    shown += (target - shown) * .15;
+    shown += (target - shown) * .3;
     bar.style.transform = `scaleX(${shown})`;
     pct.textContent = Math.round(shown * 100) + '%';
     const elapsed = performance.now() - t0;
-    if ((done >= total && elapsed > 1100 && shown > .97) || elapsed > 8000) finish();
+    if ((done >= total && elapsed > 500 && shown > .95) || elapsed > 3000) finish();
     else requestAnimationFrame(tick);
   })();
 }
@@ -215,8 +214,8 @@ function startLoader() {
 $('#projects').innerHTML = PROYECTOS.map((p, i) => `
   <article class="pfeat${i % 2 ? ' pfeat--rev' : ''}" data-id="${p.id}">
     <div class="pfeat__media" tabindex="0" role="button" aria-label="Recorrer ${esc(p.nombre)}">
-      <div class="pfeat__desk"><div class="laptop__bar"><i></i><i></i><i></i><span>${esc(p.nombre)}</span></div><div class="scr"><img src="assets/img/full/${p.id}-desktop-0.webp" alt=""></div></div>
-      <div class="pfeat__mob"><div class="scr"><img src="assets/img/${p.id}-mobile-thumb.webp" alt=""></div></div>
+      <div class="pfeat__desk"><div class="laptop__bar"><i></i><i></i><i></i><span>${esc(p.nombre)}</span></div><div class="scr"><img src="assets/img/full/${p.id}-desktop-0.webp" alt="" loading="lazy"></div></div>
+      <div class="pfeat__mob"><div class="scr"><img src="assets/img/${p.id}-mobile-thumb.webp" alt="" loading="lazy"></div></div>
       <span class="pfeat__play">Ver sitio completo <svg><use href="#i-arrow"/></svg></span>
     </div>
     <div class="pfeat__body">

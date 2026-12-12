@@ -45,11 +45,11 @@ ul,ol{margin:0;padding:0;list-style:none}
 .skip:focus{left:12px}
 
 /* ---------- Pantalla de carga ---------- */
-.loader{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#123a2d,var(--selva) 60%);transition:opacity .7s var(--ease),visibility .7s,clip-path 1s var(--ease);clip-path:inset(0 0 0 0)}
+.loader{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#123a2d,var(--selva) 60%);transition:opacity .5s var(--ease),visibility .6s,clip-path .6s var(--ease);clip-path:inset(0 0 0 0)}
 .loader.is-done{clip-path:inset(0 0 100% 0);visibility:hidden}
-.loader__in{display:grid;justify-items:center;gap:22px;transition:transform .8s var(--ease),opacity .5s}
+.loader__in{display:grid;justify-items:center;gap:22px;transition:transform .5s var(--ease),opacity .35s}
 .loader.is-done .loader__in{transform:translateY(-40px);opacity:0}
-.loader__logo{width:min(240px,62vw);height:auto;animation:logoIn 1s var(--ease) both}
+.loader__logo{width:min(240px,62vw);height:auto;animation:logoIn .6s var(--ease) both}
 @keyframes logoIn{from{opacity:0;transform:scale(.9);filter:blur(8px)}}
 @keyframes logoPulse{50%{filter:drop-shadow(0 0 18px rgba(94,230,168,.35))}}
 .loader__bar{width:min(220px,56vw);height:3px;border-radius:3px;background:var(--line);overflow:hidden}
@@ -315,9 +315,9 @@ p.kicker.intro{display:flex}
 .phone--chat{width:min(340px,100%);aspect-ratio:9/18.5}
 .chat{position:absolute;inset:0;border-radius:29px;overflow:hidden;display:flex;flex-direction:column;background:#0b1a16 radial-gradient(circle at 20% 10%,rgba(31,92,71,.35),transparent 60%)}
 .chat__head{display:flex;align-items:center;gap:10px;padding:38px 14px 12px;background:#10251f;border-bottom:1px solid var(--line)}
-.chat__av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#111;color:#F9DF16;border:1.5px solid #D10F22;flex:none}
+.chat__av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--prof);color:var(--menta);border:1.5px solid var(--menta);flex:none}
 .chat__av svg{width:24px;height:24px}
-.chat__name img{height:16px;width:auto;margin-bottom:3px}
+.chat__name b{display:block;font-size:14.5px;font-weight:600;color:var(--blanco);line-height:1.2;margin-bottom:3px}
 .chat__name small{display:block;font-size:11.5px;color:var(--menta);line-height:1}
 .chat__body{flex:1;overflow-y:auto;padding:14px 12px;display:flex;flex-direction:column;gap:10px;scrollbar-width:none}
 .chat__body::-webkit-scrollbar{display:none}
