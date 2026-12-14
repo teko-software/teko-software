@@ -23,7 +23,7 @@ const PROYECTOS = [
     tags: ['Web del negocio', 'Carta digital', 'Carrito', 'WhatsApp', 'Reservas'],
     plan: 'Web del negocio',
     partes: { desktop: 7, mobile: 9 },
-    url: 'https://coffee-break-menu.netlify.app',
+    url: 'https://coffee-break-obera.pages.dev',
   },
   {
     id: 'miniburg',
@@ -35,7 +35,19 @@ const PROYECTOS = [
     tags: ['Diseño a medida', 'Armador de packs', 'Carrito', 'WhatsApp'],
     plan: 'Carta + Pedidos',
     partes: { desktop: 3, mobile: 5 },
-    url: 'https://miniburg-menu.netlify.app',
+    url: 'https://miniburg-obera.pages.dev',
+  },
+  {
+    id: 'golos',
+    nombre: 'Golos',
+    rubro: 'Heladería · Helado soft',
+    estado: 'Propuesta para el local',
+    resumen: 'Carta divertida con buscador, una ruleta que elige el helado por vos, carrito y pedido para retirar por WhatsApp.',
+    detalle: 'Celeste, blanco y chispitas de colores, como la marca. Tiene la carta completa con buscador, una ruleta para los indecisos, el Golos Mix y el horario que avisa si está abierto. El pedido se arma en la web y llega por WhatsApp para retirar.',
+    tags: ['Carta digital', 'Ruleta', 'Carrito', 'WhatsApp'],
+    plan: 'Carta + Pedidos',
+    partes: { desktop: 4, mobile: 5 },
+    url: 'https://golos-obera.pages.dev',
   },
 ];
 
