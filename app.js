@@ -12,6 +12,8 @@ const CONFIG = {
 
 // Las capturas completas están cortadas en partes (assets/img/full/<id>-<vista>-N.webp)
 // porque los navegadores no muestran bien imágenes muy altas.
+// Al rehacer capturas, cambiá CAPTURAS_V para que los celulares no muestren las viejas.
+const CAPTURAS_V = '20261214';
 const PROYECTOS = [
   {
     id: 'coffeebreak',
@@ -66,7 +68,7 @@ const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 const money = n => '$' + n.toLocaleString('es-AR');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const waLink = text => (CONFIG.whatsapp ? `https://wa.me/${CONFIG.whatsapp}` : 'https://wa.me/') + (text ? `?text=${encodeURIComponent(text)}` : '');
-const parts = (p, v) => Array.from({ length: p.partes[v] }, (_, i) => `assets/img/full/${p.id}-${v}-${i}.webp`);
+const parts = (p, v) => Array.from({ length: p.partes[v] }, (_, i) => `assets/img/full/${p.id}-${v}-${i}.webp?v=${CAPTURAS_V}`);
 
 /* ---------- Enlaces de contacto ---------- */
 function bindContactLinks(root = document) {
@@ -228,8 +230,8 @@ function startLoader() {
 $('#projects').innerHTML = PROYECTOS.map((p, i) => `
   <article class="pfeat${i % 2 ? ' pfeat--rev' : ''}" data-id="${p.id}">
     <div class="pfeat__media" tabindex="0" role="button" aria-label="Recorrer ${esc(p.nombre)}">
-      <div class="pfeat__desk"><div class="laptop__bar"><i></i><i></i><i></i><span>${esc(p.nombre)}</span></div><div class="scr"><img src="assets/img/full/${p.id}-desktop-0.webp" alt="" loading="lazy"></div></div>
-      <div class="pfeat__mob"><div class="scr"><img src="assets/img/${p.id}-mobile-thumb.webp" alt="" loading="lazy"></div></div>
+      <div class="pfeat__desk"><div class="laptop__bar"><i></i><i></i><i></i><span>${esc(p.nombre)}</span></div><div class="scr"><img src="assets/img/full/${p.id}-desktop-0.webp?v=${CAPTURAS_V}" alt="" loading="lazy"></div></div>
+      <div class="pfeat__mob"><div class="scr"><img src="assets/img/${p.id}-mobile-thumb.webp?v=${CAPTURAS_V}" alt="" loading="lazy"></div></div>
       <span class="pfeat__play">Ver sitio completo <svg><use href="#i-arrow"/></svg></span>
     </div>
     <div class="pfeat__body">
