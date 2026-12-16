@@ -16,6 +16,18 @@ const CONFIG = {
 const CAPTURAS_V = '20261214';
 const PROYECTOS = [
   {
+    id: 'miniburg',
+    nombre: 'MiniBURG',
+    rubro: 'Hamburguesería',
+    estado: 'Cliente',
+    resumen: 'Página a medida con armador de packs, combos, carrito y pedido por WhatsApp, con toda la fuerza de la marca.',
+    detalle: 'Identidad fuerte, colores de la marca y fotos de producto en primer plano. Incluye las minis, combos y un armador de packs que calcula el precio solo. El pedido llega al WhatsApp del local ordenado y con el total.',
+    tags: ['Diseño a medida', 'Armador de packs', 'Carrito', 'WhatsApp'],
+    plan: 'Personalizado',
+    partes: { desktop: 3, mobile: 5 },
+    url: 'https://miniburg-obera.pages.dev',
+  },
+  {
     id: 'coffeebreak',
     nombre: 'Coffee Break',
     rubro: 'Cafetería & confitería',
@@ -23,21 +35,9 @@ const PROYECTOS = [
     resumen: 'Web completa con carta por categorías y buscador, combos, cumpleaños, estado abierto o cerrado y pedido directo por WhatsApp.',
     detalle: 'Una web cálida como el local: portada con fotos propias, menú por categorías con buscador, combos, “Sorpresa Break”, reservas de cumpleaños y un horario que avisa solo si está abierto o cerrado. El carrito arma el pedido y lo manda por WhatsApp.',
     tags: ['Web del negocio', 'Carta digital', 'Carrito', 'WhatsApp', 'Reservas'],
-    plan: 'Web del negocio',
+    plan: 'Personalizado',
     partes: { desktop: 7, mobile: 9 },
     url: 'https://coffee-break-obera.pages.dev',
-  },
-  {
-    id: 'miniburg',
-    nombre: 'MiniBURG',
-    rubro: 'Hamburguesería',
-    estado: 'Propuesta para el local',
-    resumen: 'Página a medida con armador de packs, combos, carrito y pedido por WhatsApp, con toda la fuerza de la marca.',
-    detalle: 'Identidad fuerte, colores de la marca y fotos de producto en primer plano. Incluye las minis, combos y un armador de packs que calcula el precio solo. El pedido llega al WhatsApp del local ordenado y con el total.',
-    tags: ['Diseño a medida', 'Armador de packs', 'Carrito', 'WhatsApp'],
-    plan: 'Carta + Pedidos',
-    partes: { desktop: 3, mobile: 5 },
-    url: 'https://miniburg-obera.pages.dev',
   },
   {
     id: 'golos',
@@ -47,9 +47,21 @@ const PROYECTOS = [
     resumen: 'Carta divertida con buscador, una ruleta que elige el helado por vos, carrito y pedido para retirar por WhatsApp.',
     detalle: 'Celeste, blanco y chispitas de colores, como la marca. Tiene la carta completa con buscador, una ruleta para los indecisos, el Golos Mix y el horario que avisa si está abierto. El pedido se arma en la web y llega por WhatsApp para retirar.',
     tags: ['Carta digital', 'Ruleta', 'Carrito', 'WhatsApp'],
-    plan: 'Carta + Pedidos',
+    plan: 'Personalizado',
     partes: { desktop: 4, mobile: 5 },
     url: 'https://golos-obera.pages.dev',
+  },
+  {
+    id: 'davis',
+    nombre: 'Bulonera Davis',
+    rubro: 'Bulonería y ferretería · Eldorado',
+    estado: 'Demo pedida por el local',
+    resumen: 'Catálogo por rubros con buscador, ofertas de mostrador, medidas por producto y pedido o presupuesto por WhatsApp.',
+    detalle: 'Amarillo y negro como la marca, con guiños de ferretería: una persiana que se abre al entrar, la barra de progreso en forma de cinta métrica y las ofertas colgadas en un tablero. El catálogo se ordena por rubros, cada producto tiene sus medidas y, si no hay stock, se consulta por WhatsApp.',
+    tags: ['Catálogo por rubros', 'Buscador', 'Presupuesto', 'WhatsApp'],
+    plan: 'Personalizado',
+    partes: { desktop: 5, mobile: 7 },
+    url: 'https://bulonera-davis.pages.dev',
   },
 ];
 
@@ -107,7 +119,7 @@ $$('a', links).forEach(a => a.addEventListener('click', () => setMenu(false)));
 addEventListener('keydown', e => { if (e.key === 'Escape') { setMenu(false); closeModal(); } });
 
 const navMap = new Map($$('a', links).map(a => [a.getAttribute('href').slice(1), a]));
-const alias = { demo: 'proyectos', faq: 'nosotros' };
+const alias = { demo: 'por-que', proceso: 'por-que', faq: 'nosotros' };
 const spy = new IntersectionObserver(entries => {
   entries.forEach(en => {
     if (!en.isIntersecting) return;
@@ -190,41 +202,17 @@ function countUp(el) {
   requestAnimationFrame(step);
 }
 
-/* ---------- Pantalla de carga: espera las fuentes y las imágenes de la portada (lo demás carga después) ---------- */
-document.documentElement.classList.add('is-loading');
-function startLoader() {
-  const box = $('#loader'), bar = $('#loaderBar'), pct = $('#loaderPct');
-  const imgs = $$('.nav img, .hero img');
-  const tasks = imgs.map(img => img.complete ? Promise.resolve() : new Promise(r => { img.addEventListener('load', r, { once: true }); img.addEventListener('error', r, { once: true }); }));
-  if (document.fonts?.ready) tasks.push(document.fonts.ready);
-  let done = 0, shown = 0;
-  const total = tasks.length || 1;
-  tasks.forEach(t => t.then(() => { done++; }));
-  const t0 = performance.now();
-  let finished = false;
-  const finish = () => {
-    if (finished) return; finished = true;
-    bar.style.transform = 'scaleX(1)'; pct.textContent = '100%';
-    setTimeout(() => {
-      box.classList.add('is-done');
-      document.documentElement.classList.remove('is-loading');
-      document.body.classList.add('is-ready');
-      setTimeout(() => $$('.hero__stats [data-count]').forEach(countUp), 900);
-      setTimeout(() => box.remove(), 700);
-    }, 120);
+/* ---------- Entrada: sin pantalla de carga. La portada se anima apenas están las fuentes (como mucho 400 ms) ---------- */
+function startIntro() {
+  let done = false;
+  const go = () => {
+    if (done) return; done = true;
+    document.body.classList.add('is-ready');
+    setTimeout(() => $$('.hero__stats [data-count]').forEach(countUp), 900);
   };
-  (function tick() {
-    if (finished) return;
-    const target = done / total;
-    shown += (target - shown) * .3;
-    bar.style.transform = `scaleX(${shown})`;
-    pct.textContent = Math.round(shown * 100) + '%';
-    const elapsed = performance.now() - t0;
-    if ((done >= total && elapsed > 500 && shown > .95) || elapsed > 3000) finish();
-    else requestAnimationFrame(tick);
-  })();
+  document.fonts?.ready.then(go);
+  setTimeout(go, 400);
 }
-
 
 /* ---------- Proyectos ---------- */
 $('#projects').innerHTML = PROYECTOS.map((p, i) => `
@@ -417,6 +405,6 @@ const waFloat = $('.wa-float');
 new IntersectionObserver(([en]) => waFloat.classList.toggle('is-hidden', en.isIntersecting), { threshold: .25 })
   .observe($('#contacto'));
 
-startLoader();
+startIntro();
 observeReveals();
 onScroll();
