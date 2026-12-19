@@ -17,7 +17,7 @@
   Cache-Control: public, max-age=604800
 
 # Página de planes sin enlazar: que ningún buscador la guarde
-/planes-nin4ya1d
+/planes
   X-Robots-Tag: noindex, nofollow, noarchive
-/planes-nin4ya1d/*
+/planes/*
   X-Robots-Tag: noindex, nofollow, noarchive
