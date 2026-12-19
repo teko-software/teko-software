@@ -21,7 +21,7 @@
 <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../styles.css?v=20261219200000">
-<link rel="stylesheet" href="planes.css?v=2">
+<link rel="stylesheet" href="planes.css?v=3">
 </head>
 <body class="pp">
 
@@ -46,7 +46,7 @@
     <div class="wrap">
       <p class="kicker">Planes y precios · Para tu negocio</p>
       <h1>Tu web, tus números y tu WhatsApp, <span class="mint">en orden.</span></h1>
-      <p class="pp-lead">Un <b>abono mensual fijo</b>, sin comisión por pedido. El armado no se cobra aparte y los cambios están incluidos. Elegí tu web y, si querés, sumale el panel y el bot: <b>con los tres tenés un 15% de descuento</b>.</p>
+      <p class="pp-lead">Un <b>abono mensual fijo</b>, sin comisión por pedido. El armado no se cobra aparte y los cambios están incluidos. Elegí tu web y, si querés, sumale el panel y el bot: <b>con dos servicios tenés un 10% de descuento, y con los tres, un 15%</b>.</p>
       <ol class="pp-indice">
         <li><a href="#web"><span class="mono">01</span>Tu web</a></li>
         <li><a href="#extras"><span class="mono">02</span>Panel y bot</a></li>
@@ -68,7 +68,7 @@
           <p class="plan__tag mono">01</p><h3>Express</h3>
           <p class="plan__for">Para arrancar rápido, con una plantilla de teko adaptada a tu negocio.</p>
           <p class="plan__price"><span class="mono"><b>$20.000</b></span><small>por mes</small></p>
-          <p class="plan__time mono">Lista en 30 minutos*</p>
+          <p class="plan__time mono">Entrega en 3 a 5 días*</p>
           <ul><li>Tu logo, tus colores y tus fotos</li><li>Carta o catálogo con precios, horarios y ubicación</li><li>Carrito y pedido armado por WhatsApp</li><li>Hasta 3 cambios por mes</li><li>Hosting incluido</li></ul>
           <p class="plan__ej">Ejemplo: <a href="https://flora-y-miga.pages.dev" target="_blank" rel="noopener">Flora &amp; Miga <svg><use href="#i-ext"/></svg></a></p>
           <a class="btn btn--ghost" data-wa="Hola, vi los planes y quisiera consultar por la web Express ($20.000 por mes).">Consultar</a>
@@ -79,10 +79,11 @@
           <p class="plan__tag mono">02</p><h3>Personalizado</h3>
           <p class="plan__for">Para negocios que quieren una web única, diseñada desde su identidad.</p>
           <p class="plan__price"><span class="mono"><b>$30.000</b></span><small>por mes</small></p>
-          <p class="plan__time mono">Entrega en 3 a 15 días</p>
+          <p class="plan__time mono">Entrega en 5 a 15 días*</p>
           <ul><li>Diseño único para tu marca</li><li>Detalles a medida: buscador, armador de combos, ruleta…</li><li>Carta, catálogo o web completa del negocio</li><li>Carrito y pedido armado por WhatsApp</li><li>Cambios de precios, productos y horarios incluidos</li><li><span><b>SEO básico:</b> la armamos bien hecha y la damos de alta en Google</span></li></ul>
           <p class="plan__ej">Ejemplos: <a href="https://golos-obera.pages.dev" target="_blank" rel="noopener">Golos <svg><use href="#i-ext"/></svg></a> · <a href="https://bulonera-davis.pages.dev" target="_blank" rel="noopener">Bulonera Davis <svg><use href="#i-ext"/></svg></a></p>
           <a class="btn btn--mint" data-wa="Hola, vi los planes y quisiera consultar por la web Personalizada ($30.000 por mes).">Consultar</a>
+          <p class="plan__fine">* Desde que nos llega todo el material: logo, productos con precios, fotos y datos de contacto.</p>
         </article>
       </div>
     </div>
@@ -124,7 +125,7 @@
       <header class="pp-head">
         <p class="kicker">03 — Armá tu combo</p>
         <h2>Calculá cuánto te queda por mes</h2>
-        <p class="sec-lead">Con la web, el panel y el bot juntos, te hacemos un <b>15% de descuento</b> sobre el total.</p>
+        <p class="sec-lead">Si sumás el panel o el bot a tu web, tenés un <b>10% de descuento</b>. Con los tres juntos, un <b>15%</b> sobre el total.</p>
       </header>
 
       <form class="combo" id="combo-form" aria-label="Calculadora de combo">
@@ -148,13 +149,11 @@
           <p class="combo__precio"><s class="mono" id="combo-antes"></s><span class="mono" id="combo-total">$0</span><small>por mes</small></p>
           <p class="combo__nota" id="combo-nota"></p>
           <a class="btn btn--mint btn--block" id="combo-wa"><svg><use href="#i-wa"/></svg><span>Pedir este combo por WhatsApp</span></a>
+          <p class="combo__incluye">Sin comisión por pedido. El armado y el hosting están incluidos; el dominio propio es opcional y va aparte.</p>
         </div>
       </form>
 
-      <ul class="plan-incl">
-        <li>Abono mensual fijo</li><li>Sin comisión por pedido</li><li>Armado y hosting incluidos</li><li>Dominio propio opcional, aparte</li>
-      </ul>
-      <p class="plan-ext">¿Tu negocio está fuera de Argentina? <a data-wa="Hola, tengo un negocio fuera de Argentina y quisiera consultar los precios en dólares.">Consultanos los precios en dólares</a>.</p>
+      <p class="plan-ext pp-ext">¿Tu negocio está fuera de Argentina? <a data-wa="Hola, tengo un negocio fuera de Argentina y quisiera consultar los precios en dólares.">Consultanos los precios en dólares</a>.</p>
     </div>
   </section>
 </main>
@@ -166,6 +165,6 @@
   </div>
 </footer>
 
-<script src="planes.js?v=1"></script>
+<script src="planes.js?v=2"></script>
 </body>
 </html>

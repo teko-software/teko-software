@@ -66,10 +66,12 @@
 .combo__precio small { color: var(--mute); font-size: 13px; }
 .combo__nota { font-size: 13.5px; color: var(--arena); min-height: 21px; margin-bottom: 18px; }
 .combo__total .btn span { white-space: normal; }
+.combo__incluye { margin-top: 14px; font-size: 13px; line-height: 1.5; color: var(--mute); text-align: center; }
+.pp-ext { margin-top: 36px; }
 
 /* Pie */
 .pp-pie { border-top: 1px solid var(--line); padding: 26px 0 34px; color: var(--mute); font-size: 14px; }
-.pp-pie__in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+.pp-pie__in { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
 .pp-pie a { display: inline-flex; align-items: center; gap: 8px; color: var(--blanco); }
 .pp-pie a:hover { color: var(--menta); }
 .pp-pie svg { width: 18px; height: 18px; }
