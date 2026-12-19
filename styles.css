@@ -371,6 +371,10 @@ p.kicker.intro{display:flex}
 .plan__price b{font-weight:500;font-variant-numeric:tabular-nums}
 .plan--feat .plan__price .mono{color:var(--menta)}
 .plan__price small{color:var(--mute);font-size:13px;line-height:1.25}
+.plan__consulta{display:grid;gap:2px;margin:20px 0 4px}
+.plan__consulta b{font-size:clamp(22px,2.2vw,26px);font-weight:600;letter-spacing:-.02em;color:var(--blanco)}
+.plan--feat .plan__consulta b{color:var(--menta)}
+.plan__consulta span{color:var(--mute);font-size:14px}
 .plan__time{margin:12px 0 18px;padding:10px 0;border-block:1px dashed var(--line2);font-size:13px;color:var(--arena)}
 .plan ul{display:grid;gap:10px;margin-bottom:26px;flex:1;align-content:start}
 .plan li{display:flex;gap:10px;font-size:14.5px}

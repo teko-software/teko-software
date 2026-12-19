@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Página sin enlazar: solo la ve quien tiene el link. No va en el sitemap ni en robots.txt (ahí quedaría a la vista). -->
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Planes y precios · teko software</title>
+<meta name="description" content="Planes de teko software: web Express o Personalizada, panel de estadísticas y bot de WhatsApp.">
+<meta name="theme-color" content="#0D2B22">
+<meta property="og:title" content="Planes y precios · teko software">
+<meta property="og:description" content="Tu web, tus números y tu WhatsApp, en orden. Abono mensual fijo, sin comisión por pedido.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="teko software">
+<meta property="og:locale" content="es_AR">
+<meta property="og:image" content="https://teko-software.pages.dev/assets/img/og-teko.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css?v=20261219200000">
+<link rel="stylesheet" href="planes.css?v=2">
+</head>
+<body class="pp">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.98L2 22l5.17-1.5A9.93 9.93 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.07.89.9-3-.2-.31a8.2 8.2 0 1 1 6.85 3.75Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.66.31 2.77 2.77 0 0 0-.86 2.06 4.8 4.8 0 0 0 1 2.55 11 11 0 0 0 4.2 3.7c1.57.68 2.18.73 2.96.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.17-.47-.29Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 2.9h10A4.1 4.1 0 0 1 21.1 7v10a4.1 4.1 0 0 1-4.1 4.1H7A4.1 4.1 0 0 1 2.9 17V7A4.1 4.1 0 0 1 7 2.9Z"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6m0-6L10 14M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="s-chart" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="40" height="36" rx="5"/><path d="M12 34V24m8 10V16m8 18v-8m8 8V12"/></g></symbol>
+  <symbol id="s-bot" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12a4 4 0 0 1 4-4h24a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H20l-8 6v-6a4 4 0 0 1-4-4z"/><path d="M17 19v2m14-2v2M18 27c3.5 2.5 8.5 2.5 12 0"/></g></symbol>
+</svg>
+
+<header class="pp-nav">
+  <div class="wrap pp-nav__in">
+    <a href="../" class="pp-nav__logo" aria-label="teko software, inicio"><img src="../assets/img/logo.svg" alt="teko software" width="132" height="54"></a>
+    <a class="btn btn--sm btn--mint" data-wa="Hola, vi los planes de teko y quisiera hacer una consulta."><svg><use href="#i-wa"/></svg><span>Consultar</span></a>
+  </div>
+</header>
+
+<main>
+  <!-- Portada -->
+  <section class="pp-hero">
+    <div class="wrap">
+      <p class="kicker">Planes y precios · Para tu negocio</p>
+      <h1>Tu web, tus números y tu WhatsApp, <span class="mint">en orden.</span></h1>
+      <p class="pp-lead">Un <b>abono mensual fijo</b>, sin comisión por pedido. El armado no se cobra aparte y los cambios están incluidos. Elegí tu web y, si querés, sumale el panel y el bot: <b>con los tres tenés un 15% de descuento</b>.</p>
+      <ol class="pp-indice">
+        <li><a href="#web"><span class="mono">01</span>Tu web</a></li>
+        <li><a href="#extras"><span class="mono">02</span>Panel y bot</a></li>
+        <li><a href="#combo"><span class="mono">03</span>Armá tu combo</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 01 Web -->
+  <section class="pp-sec" id="web">
+    <div class="wrap">
+      <header class="pp-head">
+        <p class="kicker">01 — Tu web</p>
+        <h2>Elegí cómo querés tu web</h2>
+        <p class="sec-lead">Las dos llevan tu logo, tus colores y tus fotos, y el pedido te llega armado a tu WhatsApp.</p>
+      </header>
+      <div class="plans plans--2">
+        <article class="plan">
+          <p class="plan__tag mono">01</p><h3>Express</h3>
+          <p class="plan__for">Para arrancar rápido, con una plantilla de teko adaptada a tu negocio.</p>
+          <p class="plan__price"><span class="mono"><b>$20.000</b></span><small>por mes</small></p>
+          <p class="plan__time mono">Lista en 30 minutos*</p>
+          <ul><li>Tu logo, tus colores y tus fotos</li><li>Carta o catálogo con precios, horarios y ubicación</li><li>Carrito y pedido armado por WhatsApp</li><li>Hasta 3 cambios por mes</li><li>Hosting incluido</li></ul>
+          <p class="plan__ej">Ejemplo: <a href="https://flora-y-miga.pages.dev" target="_blank" rel="noopener">Flora &amp; Miga <svg><use href="#i-ext"/></svg></a></p>
+          <a class="btn btn--ghost" data-wa="Hola, vi los planes y quisiera consultar por la web Express ($20.000 por mes).">Consultar</a>
+          <p class="plan__fine">* Desde que nos llega todo el material: logo, productos con precios, fotos y datos de contacto.</p>
+        </article>
+        <article class="plan plan--feat">
+          <span class="plan__badge mono">Más completo</span>
+          <p class="plan__tag mono">02</p><h3>Personalizado</h3>
+          <p class="plan__for">Para negocios que quieren una web única, diseñada desde su identidad.</p>
+          <p class="plan__price"><span class="mono"><b>$30.000</b></span><small>por mes</small></p>
+          <p class="plan__time mono">Entrega en 3 a 15 días</p>
+          <ul><li>Diseño único para tu marca</li><li>Detalles a medida: buscador, armador de combos, ruleta…</li><li>Carta, catálogo o web completa del negocio</li><li>Carrito y pedido armado por WhatsApp</li><li>Cambios de precios, productos y horarios incluidos</li><li><span><b>SEO básico:</b> la armamos bien hecha y la damos de alta en Google</span></li></ul>
+          <p class="plan__ej">Ejemplos: <a href="https://golos-obera.pages.dev" target="_blank" rel="noopener">Golos <svg><use href="#i-ext"/></svg></a> · <a href="https://bulonera-davis.pages.dev" target="_blank" rel="noopener">Bulonera Davis <svg><use href="#i-ext"/></svg></a></p>
+          <a class="btn btn--mint" data-wa="Hola, vi los planes y quisiera consultar por la web Personalizada ($30.000 por mes).">Consultar</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 Extras -->
+  <section class="pp-sec pp-sec--alt" id="extras">
+    <div class="wrap">
+      <header class="pp-head">
+        <p class="kicker">02 — Sumale a tu web</p>
+        <h2>Mirá cómo te va y dejá de contestar lo mismo</h2>
+        <p class="sec-lead">Dos servicios que se suman a tu web, con el mismo abono mensual y sin contratos largos.</p>
+      </header>
+      <div class="plans plans--2">
+        <article class="plan pp-extra">
+          <svg class="pp-extra__ic" aria-hidden="true"><use href="#s-chart"/></svg>
+          <h3>Panel de administrador</h3>
+          <p class="plan__for">Los números de tu negocio, claros y desde el celular.</p>
+          <p class="plan__price"><span class="mono"><b>$15.000</b></span><small>por mes</small></p>
+          <ul><li>Cuánta gente entra a tu web y de dónde viene: Instagram, Google, QR…</li><li>Pedidos y ventas del mes, comparados con el mes anterior</li><li>Tus productos más pedidos y los que se miran pero no se piden</li><li>Los días y horarios en que más te piden</li><li>Un resumen con lo que funcionó y qué podés mejorar</li></ul>
+          <a class="btn btn--ghost" data-wa="Hola, vi los planes y quisiera consultar por el panel de administrador ($15.000 por mes).">Consultar</a>
+        </article>
+        <article class="plan pp-extra">
+          <svg class="pp-extra__ic" aria-hidden="true"><use href="#s-bot"/></svg>
+          <h3>Bot de WhatsApp</h3>
+          <p class="plan__for">Contesta por vos las preguntas de siempre, a cualquier hora.</p>
+          <p class="plan__price"><span class="mono"><b>$40.000</b></span><small>por mes</small></p>
+          <ul><li>Responde horarios, precios, envíos y dudas sobre tu carta, las 24 horas</li><li>Cuando hace falta una persona, te avisa para que contestes vos</li><li>Un panel con todas las charlas, con una contraseña que solo tenés vos</li><li>Funciona en un número propio del negocio</li></ul>
+          <a class="btn btn--ghost" data-wa="Hola, vi los planes y quisiera consultar por el bot de WhatsApp ($40.000 por mes).">Consultar</a>
+          <p class="plan__fine">El bot usa un número aparte: el chip lo compra el negocio y nosotros lo dejamos funcionando.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 Combo -->
+  <section class="pp-sec" id="combo">
+    <div class="wrap">
+      <header class="pp-head">
+        <p class="kicker">03 — Armá tu combo</p>
+        <h2>Calculá cuánto te queda por mes</h2>
+        <p class="sec-lead">Con la web, el panel y el bot juntos, te hacemos un <b>15% de descuento</b> sobre el total.</p>
+      </header>
+
+      <form class="combo" id="combo-form" aria-label="Calculadora de combo">
+        <div class="combo__opciones">
+          <fieldset class="combo__grupo">
+            <legend>Tu web</legend>
+            <label class="combo__op"><input type="radio" name="web" value="express" data-precio="20000" data-nombre="Web Express" checked><span><b>Express</b><small class="mono">$20.000</small></span></label>
+            <label class="combo__op"><input type="radio" name="web" value="personalizado" data-precio="30000" data-nombre="Web Personalizada"><span><b>Personalizado</b><small class="mono">$30.000</small></span></label>
+          </fieldset>
+          <fieldset class="combo__grupo">
+            <legend>Sumale</legend>
+            <label class="combo__op combo__op--check"><input type="checkbox" name="panel" data-precio="15000" data-nombre="Panel de administrador" checked><span><b>Panel de administrador</b><small class="mono">$15.000</small></span></label>
+            <label class="combo__op combo__op--check"><input type="checkbox" name="bot" data-precio="40000" data-nombre="Bot de WhatsApp" checked><span><b>Bot de WhatsApp</b><small class="mono">$40.000</small></span></label>
+          </fieldset>
+        </div>
+
+        <div class="combo__total" aria-live="polite">
+          <p class="combo__et mono">Tu abono</p>
+          <ul class="combo__lineas" id="combo-lineas"></ul>
+          <p class="combo__desc" id="combo-desc"></p>
+          <p class="combo__precio"><s class="mono" id="combo-antes"></s><span class="mono" id="combo-total">$0</span><small>por mes</small></p>
+          <p class="combo__nota" id="combo-nota"></p>
+          <a class="btn btn--mint btn--block" id="combo-wa"><svg><use href="#i-wa"/></svg><span>Pedir este combo por WhatsApp</span></a>
+        </div>
+      </form>
+
+      <ul class="plan-incl">
+        <li>Abono mensual fijo</li><li>Sin comisión por pedido</li><li>Armado y hosting incluidos</li><li>Dominio propio opcional, aparte</li>
+      </ul>
+      <p class="plan-ext">¿Tu negocio está fuera de Argentina? <a data-wa="Hola, tengo un negocio fuera de Argentina y quisiera consultar los precios en dólares.">Consultanos los precios en dólares</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="pp-pie">
+  <div class="wrap pp-pie__in">
+    <span>teko software · Oberá, Misiones · Precios de diciembre de 2026</span>
+    <a data-ig><svg><use href="#i-ig"/></svg>@teko.software</a>
+  </div>
+</footer>
+
+<script src="planes.js?v=1"></script>
+</body>
+</html>
